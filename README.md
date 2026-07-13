@@ -22,7 +22,7 @@ This portfolio is a reflection of my journey as a developer and creator. It show
 
 ## 🚀 Live Demo
 
-🔗 **Portfolio:** *[(Add your portfolio link here)](https://adityaa.space/)*
+🔗 **Portfolio:** *[(portfolio link here)](https://adityaa.space/)*
 
 ## 📂 Getting Started
 
@@ -49,8 +49,8 @@ Open `index.html` in your browser or use Live Server.
 
 ## 🤝 Connect With Me
 
-- 🌐 Portfolio: [*(Your Website)*](https://adityaa.space/)
-- 💼 LinkedIn: [*(Your LinkedIn)*](https://www.linkedin.com/in/aditya-pratap-singh-41851b38b/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BoNvLhYvfQGCBhpxMt6nCnQ%3D%3D)
+- 🌐 Portfolio: [*(Website)*](https://adityaa.space/)
+- 💼 LinkedIn: [*(LinkedIn)*](https://www.linkedin.com/in/aditya-pratap-singh-41851b38b/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BoNvLhYvfQGCBhpxMt6nCnQ%3D%3D)
 - 📧 Email: adityapratapsingh643@gmail.com
 
 ## ⭐ Support
