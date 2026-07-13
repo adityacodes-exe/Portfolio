@@ -22,7 +22,7 @@ This portfolio is a reflection of my journey as a developer and creator. It show
 
 ## 🚀 Live Demo
 
-🔗 **Portfolio:** *[(portfolio link here)](https://adityaa.space/)*
+🔗 **Portfolio:** *[(portfolio link)](https://adityaa.space/)*
 
 ## 📂 Getting Started
 
